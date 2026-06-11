@@ -1,0 +1,87 @@
+ticker,bucket,sector,panel_first,panel_last,note
+AMXB.MX,live,telecom,2008-01-02,2026-06-09,"America Movil (AMXL->AMXB 2023, Yahoo carries history)"
+WALMEX.MX,live,staples,2008-01-02,2026-06-09,Walmart de Mexico
+GMEXICOB.MX,live,materials,2008-01-02,2026-06-09,Grupo Mexico
+FEMSAUBD.MX,live,staples,2008-01-02,2026-06-09,FEMSA
+GFNORTEO.MX,live,financials,2008-01-02,2026-06-09,Banorte
+CEMEXCPO.MX,live,materials,2008-01-02,2026-06-09,Cemex
+BIMBOA.MX,live,staples,2008-01-02,2026-06-09,Bimbo
+ALSEA.MX,live,discretionary,2008-01-02,2026-06-09,Alsea
+GRUMAB.MX,live,staples,2008-01-02,2026-06-09,Gruma
+KIMBERA.MX,live,staples,2008-01-02,2026-06-09,Kimberly-Clark Mex
+AC.MX,live,staples,2008-01-02,2026-06-09,Arca Continental
+KOFUBL.MX,live,staples,2019-04-11,2026-06-09,Coca-Cola FEMSA (KOFL->KOFUBL 2019)
+PINFRA.MX,live,industrials,2008-01-02,2026-06-09,Pinfra
+GAPB.MX,live,industrials,2008-01-02,2026-06-09,GAP airports
+OMAB.MX,live,industrials,2008-01-02,2026-06-09,OMA airports
+ASURB.MX,live,industrials,2008-01-02,2026-06-09,ASUR airports
+ORBIA.MX,live,materials,2008-01-02,2026-06-09,"Orbia (ex Mexichem, history carried)"
+GCARSOA1.MX,live,industrials,2008-01-02,2026-06-09,Grupo Carso
+TLEVISACPO.MX,live,telecom,2008-01-02,2026-06-09,Televisa
+LABB.MX,live,healthcare,2008-06-18,2026-06-09,Genomma Lab
+LIVEPOLC-1.MX,live,discretionary,2008-01-02,2026-06-09,Liverpool
+MEGACPO.MX,live,telecom,2008-01-02,2026-06-09,Megacable
+BOLSAA.MX,live,financials,2008-06-13,2026-06-09,Bolsa Mexicana
+GENTERA.MX,live,financials,2010-12-30,2026-06-09,Gentera (ex Compartamos)
+CHDRAUIB.MX,live,staples,2010-05-04,2026-06-09,Chedraui
+Q.MX,live,financials,2015-07-17,2026-06-09,Qualitas
+VESTA.MX,live,industrials,2012-07-20,2026-06-09,Vesta (IPO 2012)
+PE&OLES.MX,live,materials,2008-01-02,2026-06-09,Penoles
+GFINBURO.MX,live,financials,2008-01-02,2026-06-09,Inbursa
+ALPEKA.MX,live,materials,2012-04-26,2026-06-09,Alpek (IPO 2012)
+VOLARA.MX,live,industrials,2013-09-18,2026-06-09,Volaris (IPO 2013)
+CUERVO.MX,live,staples,2017-02-09,2026-06-09,Becle/Cuervo (IPO 2017)
+BBAJIOO.MX,live,financials,2017-06-08,2026-06-09,BanBajio (IPO 2017)
+RA.MX,live,financials,2011-07-15,2026-06-09,Regional (Banregio)
+GCC.MX,live,materials,2008-01-02,2026-06-09,GCC cement
+TRAXIONA.MX,live,industrials,2017-09-29,2026-06-09,Traxion (IPO 2017)
+LACOMERUBC.MX,live,staples,2016-01-04,2026-06-09,La Comer (ex-Comerci spin 2016)
+SORIANAB.MX,live,staples,2008-01-02,2026-06-09,Soriana
+HERDEZ.MX,live,staples,2008-01-02,2026-06-09,Herdez
+ARA.MX,live,discretionary,2008-01-02,2026-06-09,Consorcio ARA homebuilder
+AGUA.MX,live,industrials,2014-12-11,2026-06-09,Rotoplas (IPO 2014)
+VITROA.MX,live,materials,2008-01-02,2026-06-09,Vitro
+SIMECB.MX,live,materials,2008-01-02,2026-06-09,Simec steel
+ICHB.MX,live,materials,2008-01-02,2026-06-09,ICH steel
+AXTELCPO.MX,live,telecom,2008-01-02,2026-06-09,Axtel
+GISSAA.MX,live,industrials,2008-01-02,2026-06-09,Grupo Industrial Saltillo
+KUOB.MX,live,industrials,2008-01-02,2026-06-09,Grupo KUO
+CMOCTEZ.MX,live,materials,2008-01-02,2026-06-09,Cementos Moctezuma (illiquid)
+FRAGUAB.MX,live,staples,2008-01-02,2026-06-09,Fragua pharmacies (illiquid)
+GPH1.MX,live,discretionary,2009-02-18,2026-06-09,Grupo Palacio Hierro (illiquid)
+MINSAB.MX,live,staples,2008-01-02,2026-06-09,Minsa (illiquid)
+AUTLANB.MX,live,materials,2008-01-02,2026-06-09,Autlan
+POCHTECB.MX,live,materials,2008-01-10,2026-06-09,Pochteca
+CYDSASAA.MX,live,materials,2008-01-02,2026-06-09,Cydsa
+HCITY.MX,live,discretionary,2013-06-14,2026-06-09,Hoteles City Express
+VINTE.MX,live,discretionary,2016-09-29,2026-06-09,Vinte homebuilder (IPO 2016)
+CADUA.MX,live,discretionary,2015-12-04,2026-06-09,Cadu homebuilder (IPO 2015)
+HOTEL.MX,live,discretionary,2014-09-12,2026-06-09,Grupo Hotelero Santa Fe
+SPORTS.MX,live,discretionary,2010-10-07,2026-06-09,Sports World
+BAFARB.MX,live,staples,2008-01-02,2025-04-29,Bafar
+GMD.MX,live,industrials,2008-01-02,2026-06-09,GMD infra (illiquid)
+PASAB.MX,live,industrials,2008-01-02,2026-06-09,PASA (illiquid)
+AZTECACPO.MX,delisted,telecom,2008-01-02,2026-03-18,"TV Azteca - suspended 2023, delisted 2026"
+AEROMEX.MX,delisted,industrials,2011-04-29,2026-06-09,"Aeromexico - Ch11, delisted 2022"
+ICA.MX,delisted,industrials,2008-01-02,2025-09-18,"Empresas ICA - bankrupt 2017, suspended"
+GEOB.MX,delisted,discretionary,2008-01-02,2021-10-20,"Corporacion GEO - bankrupt, delisted 2020"
+HOMEX.MX,delisted,discretionary,2008-01-02,2026-06-09,Homex - bankrupt 2014+
+URBI.MX,delisted,discretionary,2008-01-02,2024-11-28,"Urbi - bankrupt, delisted 2024"
+NEMAKA.MX,delisted,industrials,2015-07-01,2026-06-09,Nemak - delisted 2021 per elceo
+GFINTERO.MX,delisted,financials,2018-03-14,2018-07-17,Interacciones - merged Banorte 2018
+SITES1A-1.MX,delisted,telecom,2022-03-15,2026-06-09,Telesites - tender 2023
+GENSEG.MX,delisted,financials,2008-01-02,2026-06-09,General de Seguros 2021
+MFRISCOA-1.MX,delisted,materials,2011-01-04,2026-06-09,Minera Frisco - tender
+IDEALB-1.MX,delisted,industrials,2008-01-02,2026-06-09,IDEAL - tender 2021
+CREAL.MX,delisted,financials,2012-10-17,2026-06-09,Credito Real - bankrupt 2022
+UNIFINA.MX,delisted,financials,2015-05-22,2026-06-09,Unifin - bankrupt 2022
+GFAMSAA.MX,delisted,discretionary,2008-01-02,2026-06-09,Famsa - insolvent 2020
+TELMEXL.MX,delisted,telecom,2008-01-02,2012-12-24,Telmex - Slim tender 2012
+SAB.MX,delisted,healthcare,2008-01-02,2018-06-11,Grupo Casa Saba - 2018
+CERAMICB.MX,delisted,materials,2008-01-02,2026-06-09,Interceramic - 2024
+POSADASA.MX,delisted,discretionary,2008-01-02,2026-06-09,Grupo Posadas (delisted?)
+CULTIBAB.MX,live,staples,2008-01-02,2026-06-09,Cultiba (illiquid)
+FINDEP.MX,live,financials,2008-01-02,2026-06-09,Financiera Independencia
+DINEB.MX,live,industrials,2008-01-02,2026-06-09,Dine (illiquid)
+CIEB.MX,live,discretionary,2008-01-02,2026-06-09,CIE entertainment
+ALFA.MX,live,industrials,2012-05-31,2022-08-31,"Alfa - Yahoo carries only 2012-2022 under ALFA.MX (data gap, not delisting)"

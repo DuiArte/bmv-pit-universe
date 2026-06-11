@@ -1,0 +1,4 @@
+# rebuilt locally by scripts/fetch_universe.py — never redistributed (vendor ToS)
+*.parquet
+__pycache__/
+*.pyc
